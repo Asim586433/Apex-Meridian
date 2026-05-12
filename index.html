@@ -1,0 +1,1974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================
+       APEX MERIDIAN TRADE — Single Page Website
+       Complete self-contained production file
+       All CSS and JS inline
+       ============================================ -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- SEO Meta Tags -->
+  <title>Apex Meridian Trade | Origin Direct Commodity Trade Across Africa &amp; Global Markets</title>
+  <meta name="description" content="Apex Meridian Trade is an institutional commodity trading and private capital firm specializing in direct sourcing of agricultural and mineral commodities across West Africa and global markets.">
+  <meta name="keywords" content="commodity trading, Africa trade, cocoa, rubber, manganese, private capital, trade finance, West Africa sourcing">
+  <meta name="author" content="Apex Meridian Trade">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.apexmeridiantrade.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.apexmeridiantrade.com/">
+  <meta property="og:title" content="Apex Meridian Trade | Origin Direct Commodity Trade">
+  <meta property="og:description" content="Institutional commodity trading and private capital firm specializing in direct sourcing across Africa and global markets.">
+  <meta property="og:image" content="https://www.apexmeridiantrade.com/assets/og-image.jpg">
+  <meta property="og:site_name" content="Apex Meridian Trade">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apex Meridian Trade | Origin Direct Commodity Trade">
+  <meta name="twitter:description" content="Institutional commodity trading and private capital firm specializing in direct sourcing across Africa and global markets.">
+  <meta name="twitter:image" content="https://www.apexmeridiantrade.com/assets/og-image.jpg">
+
+  <!-- Favicon (inline SVG data URI) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230B1C33'/%3E%3Ctext x='32' y='42' text-anchor='middle' fill='%23B8882A' font-family='Georgia,serif' font-size='26' font-weight='600' letter-spacing='2'%3EAM%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Apex Meridian Trade",
+    "url": "https://www.apexmeridiantrade.com",
+    "description": "Institutional commodity trading and private capital firm specializing in direct sourcing of agricultural and mineral commodities across West Africa and global markets.",
+    "address": [
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Wilmington",
+        "addressRegion": "DE",
+        "addressCountry": "US"
+      },
+      {
+        "@type": "PostalAddress",
+        "addressLocality": "Accra",
+        "addressCountry": "GH"
+      }
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "Trade Inquiries",
+      "email": "trade@apexmeridiantrade.com"
+    }
+  }
+  </script>
+
+
+  <!-- ============================================
+       INLINE STYLESHEET
+       ============================================ -->
+  <style>
+    /* ============================================
+       1. CSS CUSTOM PROPERTIES
+       ============================================ */
+    :root {
+      --navy:         #0B1C33;
+      --navy-deep:    #071320;
+      --navy-mid:     #0F2440;
+      --gold:         #B8882A;
+      --gold-light:   #CFA04A;
+      --cream:        #F7F5F0;
+      --cream-dark:   #EDE9E0;
+      --white:        #FFFFFF;
+      --dark-text:    #1A1A2E;
+      --gray:         #6B7180;
+      --gray-light:   #9DA3B0;
+      --gray-border:  #D4D6DB;
+
+      --space-xs:     8px;
+      --space-sm:     16px;
+      --space-md:     24px;
+      --space-lg:     32px;
+      --space-xl:     48px;
+      --space-2xl:    64px;
+      --space-3xl:    96px;
+      --space-4xl:    128px;
+
+      --max-width:    1200px;
+      --nav-height:   80px;
+
+      --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-body:    'Barlow', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-label:   'Barlow Condensed', 'Barlow', sans-serif;
+
+      --ease-out:     cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --transition:   0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+
+
+    /* ============================================
+       2. RESET & BASE
+       ============================================ */
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: var(--nav-height);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--dark-text);
+      background-color: var(--white);
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    ul, ol {
+      list-style: none;
+    }
+
+    button {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+
+    /* ============================================
+       3. TYPOGRAPHY HELPERS
+       ============================================ */
+    .section-eyebrow {
+      display: block;
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: 13px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: var(--space-sm);
+    }
+
+    .section-eyebrow--light {
+      color: var(--gold-light);
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.15;
+      color: var(--dark-text);
+      letter-spacing: -0.01em;
+    }
+
+    .section-heading--light {
+      color: var(--cream);
+    }
+
+    .gold-line {
+      width: 48px;
+      height: 1px;
+      background-color: var(--gold);
+      margin-top: var(--space-md);
+    }
+
+
+    /* ============================================
+       4. LAYOUT
+       ============================================ */
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding-left: 40px;
+      padding-right: 40px;
+    }
+
+    /* Scroll-triggered animation base state */
+    [data-animate] {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+    }
+
+    [data-animate].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+
+    /* ============================================
+       5. NAVIGATION
+       ============================================ */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      height: var(--nav-height);
+      background-color: transparent;
+      transition: background-color 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+    }
+
+    .nav--scrolled {
+      background-color: var(--navy);
+      box-shadow: 0 1px 0 rgba(184, 136, 42, 0.15);
+    }
+
+    .nav__container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 40px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Logo */
+    .nav__logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav__logo-mark {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--gold);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+    }
+
+    .nav__logo-text {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 18px;
+      color: var(--cream);
+      letter-spacing: 0.02em;
+    }
+
+    /* Nav Links */
+    .nav__links {
+      display: flex;
+      align-items: center;
+      gap: var(--space-lg);
+    }
+
+    .nav__links a {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--cream);
+      opacity: 0.75;
+      transition: opacity var(--transition), color var(--transition);
+      position: relative;
+    }
+
+    .nav__links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 1px;
+      background-color: var(--gold);
+      transition: width var(--transition);
+    }
+
+    .nav__links a:hover {
+      opacity: 1;
+      color: var(--gold-light);
+    }
+
+    .nav__links a:hover::after {
+      width: 100%;
+    }
+
+    .nav__cta {
+      padding: 8px 20px !important;
+      border: 1px solid var(--gold) !important;
+      opacity: 1 !important;
+    }
+
+    .nav__cta::after {
+      display: none !important;
+    }
+
+    .nav__cta:hover {
+      background-color: var(--gold) !important;
+      color: var(--navy) !important;
+    }
+
+    /* Mobile Toggle */
+    .nav__toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+    }
+
+    .nav__toggle-bar {
+      display: block;
+      width: 24px;
+      height: 1px;
+      background-color: var(--cream);
+      transition: transform var(--transition), opacity var(--transition);
+    }
+
+    .nav__toggle.is-active .nav__toggle-bar:nth-child(1) {
+      transform: translateY(6px) rotate(45deg);
+    }
+
+    .nav__toggle.is-active .nav__toggle-bar:nth-child(2) {
+      opacity: 0;
+    }
+
+    .nav__toggle.is-active .nav__toggle-bar:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg);
+    }
+
+
+    /* ============================================
+       6. HERO SECTION
+       ============================================ */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--navy);
+      text-align: center;
+      padding: 120px 40px 80px;
+      overflow: hidden;
+    }
+
+    /* Subtle noise texture */
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .hero__content {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+    }
+
+    /* Eyebrow */
+    .hero__eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: var(--space-xl);
+      animation: heroFadeUp 0.8s var(--ease-out) 0.2s both;
+    }
+
+    .hero__eyebrow-text {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .hero__eyebrow-line {
+      width: 40px;
+      height: 1px;
+      background-color: var(--gold);
+      opacity: 0.5;
+    }
+
+    /* Title */
+    .hero__title {
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-size: clamp(3rem, 7vw, 5.5rem);
+      line-height: 1.05;
+      color: var(--cream);
+      letter-spacing: -0.02em;
+      margin-bottom: var(--space-lg);
+      animation: heroFadeUp 0.8s var(--ease-out) 0s both;
+    }
+
+    /* Divider */
+    .hero__divider {
+      width: 64px;
+      height: 1px;
+      background-color: var(--gold);
+      margin: 0 auto var(--space-lg);
+      animation: heroLineGrow 1s var(--ease-out) 0.6s both;
+    }
+
+    /* Tagline */
+    .hero__tagline {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(1.1rem, 2.2vw, 1.45rem);
+      line-height: 1.6;
+      color: var(--cream);
+      opacity: 0.85;
+      margin-bottom: var(--space-xl);
+      animation: heroFadeUp 0.8s var(--ease-out) 0.4s both;
+    }
+
+    /* Meta */
+    .hero__meta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-family: var(--font-label);
+      font-weight: 400;
+      font-size: 12px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gray-light);
+      animation: heroFadeUp 0.8s var(--ease-out) 0.6s both;
+    }
+
+    .hero__meta-sep {
+      color: var(--gold);
+      opacity: 0.5;
+    }
+
+    /* Scroll Indicator */
+    .hero__scroll {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      animation: heroFadeUp 0.8s var(--ease-out) 1s both;
+    }
+
+    .hero__scroll-text {
+      font-family: var(--font-label);
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gray-light);
+      opacity: 0.5;
+    }
+
+    .hero__scroll-line {
+      width: 1px;
+      height: 32px;
+      background-color: var(--gold);
+      opacity: 0.4;
+      animation: scrollPulse 2s ease-in-out infinite;
+    }
+
+
+    /* ============================================
+       7. STATS SECTION
+       ============================================ */
+    .stats {
+      background-color: var(--cream);
+      padding: var(--space-3xl) 0;
+    }
+
+    .stats__grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background-color: var(--gray-border);
+      border: 1px solid var(--gray-border);
+    }
+
+    .stats__card {
+      background-color: var(--cream);
+      padding: var(--space-xl) var(--space-lg);
+      text-align: center;
+    }
+
+    .stats__number {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+      line-height: 1;
+      color: var(--navy);
+      margin-bottom: var(--space-sm);
+    }
+
+    .stats__number small {
+      font-size: 0.5em;
+      font-weight: 400;
+    }
+
+    .stats__number sup {
+      font-size: 0.45em;
+      font-weight: 400;
+      vertical-align: super;
+    }
+
+    .stats__label {
+      display: block;
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gray);
+    }
+
+
+    /* ============================================
+       8. ABOUT SECTION
+       ============================================ */
+    .about {
+      background-color: var(--white);
+      padding: var(--space-4xl) 0;
+    }
+
+    .about__header {
+      margin-bottom: var(--space-3xl);
+    }
+
+    .about__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-3xl);
+    }
+
+    .about__col-title {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 1.5rem;
+      color: var(--navy);
+      margin-bottom: var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid var(--gold);
+      display: inline-block;
+    }
+
+    .about__text {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: var(--gray);
+      margin-bottom: var(--space-md);
+    }
+
+    .about__text:last-child {
+      margin-bottom: 0;
+    }
+
+
+    /* ============================================
+       9. SERVICES SECTION
+       ============================================ */
+    .services {
+      background-color: var(--cream);
+      padding: var(--space-4xl) 0;
+    }
+
+    .services__header {
+      margin-bottom: var(--space-3xl);
+    }
+
+    .services__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-lg);
+    }
+
+    .services__card {
+      background-color: var(--white);
+      border: 1px solid var(--cream-dark);
+      border-top: 2px solid var(--gold);
+      padding: var(--space-xl) var(--space-lg);
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .services__card:hover {
+      border-color: var(--gold);
+      box-shadow: 0 8px 32px rgba(11, 28, 51, 0.06);
+    }
+
+    .services__card-number {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 300;
+      font-size: 2.5rem;
+      color: var(--gold);
+      opacity: 0.4;
+      margin-bottom: var(--space-md);
+      line-height: 1;
+    }
+
+    .services__card-title {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: var(--space-md);
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid var(--cream-dark);
+    }
+
+    .services__card-text {
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--gray);
+    }
+
+
+    /* ============================================
+       10. CURRENT OFFERING SECTION
+       ============================================ */
+    .offerings {
+      background-color: var(--white);
+      padding: var(--space-4xl) 0;
+    }
+
+    .offerings__header {
+      margin-bottom: var(--space-3xl);
+    }
+
+    /* Data Table */
+    .offerings__table-wrap {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin-bottom: var(--space-3xl);
+      border: 1px solid var(--cream-dark);
+    }
+
+    .offerings__table {
+      min-width: 820px;
+      font-size: 0.9rem;
+    }
+
+    .offerings__table thead {
+      background-color: var(--navy);
+    }
+
+    .offerings__table th {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      padding: var(--space-md);
+      text-align: left;
+      white-space: nowrap;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .offerings__table td {
+      padding: var(--space-md);
+      color: var(--dark-text);
+      border-bottom: 1px solid var(--cream-dark);
+      vertical-align: top;
+      line-height: 1.6;
+    }
+
+    .offerings__table tbody tr:nth-child(even) {
+      background-color: var(--cream);
+    }
+
+    .offerings__table tbody tr:hover {
+      background-color: rgba(184, 136, 42, 0.04);
+    }
+
+    .offerings__table strong {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .table-detail {
+      font-size: 0.8rem;
+      color: var(--gray);
+    }
+
+    /* Pipeline */
+    .offerings__pipeline {
+      background-color: var(--navy);
+      padding: var(--space-xl);
+    }
+
+    .offerings__pipeline-title {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 1.25rem;
+      color: var(--gold);
+      margin-bottom: var(--space-xs);
+    }
+
+    .offerings__pipeline-subtitle {
+      font-size: 0.85rem;
+      color: var(--gray-light);
+      margin-bottom: var(--space-lg);
+    }
+
+    .offerings__pipeline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-md);
+    }
+
+    .offerings__pipeline-item {
+      border-left: 2px solid var(--gold);
+      padding-left: var(--space-md);
+    }
+
+    .offerings__pipeline-label {
+      display: block;
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 1.1rem;
+      color: var(--cream);
+      margin-bottom: 4px;
+    }
+
+    .offerings__pipeline-detail {
+      display: block;
+      font-family: var(--font-label);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gray-light);
+    }
+
+
+    /* ============================================
+       11. COMPARISON SECTION
+       ============================================ */
+    .comparison {
+      background-color: var(--navy);
+      padding: var(--space-4xl) 0;
+    }
+
+    .comparison__header {
+      margin-bottom: var(--space-3xl);
+    }
+
+    .comparison__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xl);
+    }
+
+    .comparison__col {
+      padding: var(--space-xl);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .comparison__col-title {
+      font-family: var(--font-display);
+      font-weight: 500;
+      font-size: 1.35rem;
+      margin-bottom: var(--space-lg);
+      padding-bottom: var(--space-sm);
+      border-bottom: 1px solid;
+    }
+
+    .comparison__col--market {
+      background-color: rgba(255, 255, 255, 0.02);
+    }
+
+    .comparison__col--market .comparison__col-title {
+      color: var(--gray-light);
+      border-bottom-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .comparison__col--apex {
+      background-color: rgba(184, 136, 42, 0.04);
+      border-color: rgba(184, 136, 42, 0.15);
+    }
+
+    .comparison__col--apex .comparison__col-title {
+      color: var(--gold-light);
+      border-bottom-color: var(--gold);
+    }
+
+    .comparison__list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .comparison__list li {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      padding-left: var(--space-md);
+      position: relative;
+    }
+
+    .comparison__col--market .comparison__list li {
+      color: var(--gray-light);
+      border-left: 3px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .comparison__col--apex .comparison__list li {
+      color: var(--cream);
+      border-left: 3px solid var(--gold);
+    }
+
+
+    /* ============================================
+       12. LEADERSHIP SECTION
+       ============================================ */
+    .team {
+      background-color: var(--cream);
+      padding: var(--space-4xl) 0;
+    }
+
+    .team__header {
+      margin-bottom: var(--space-3xl);
+    }
+
+    .team__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-xl);
+    }
+
+    .team__card {
+      background-color: var(--white);
+      border: 1px solid var(--cream-dark);
+      padding: var(--space-xl) var(--space-lg);
+      text-align: center;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .team__card:hover {
+      border-color: var(--gold);
+      box-shadow: 0 8px 32px rgba(11, 28, 51, 0.06);
+    }
+
+    .team__photo-wrap {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto var(--space-lg);
+      overflow: hidden;
+      border: 1px solid var(--cream-dark);
+    }
+
+    .team__photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: grayscale(20%);
+      transition: filter var(--transition);
+    }
+
+    .team__card:hover .team__photo {
+      filter: grayscale(0%);
+    }
+
+    .team__name {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 4px;
+    }
+
+    .team__role {
+      display: block;
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: var(--space-md);
+    }
+
+    .team__bio {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: var(--gray);
+      margin-bottom: var(--space-lg);
+    }
+
+    .team__links {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-sm);
+    }
+
+    .team__link {
+      font-family: var(--font-label);
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--navy);
+      padding: 6px 16px;
+      border: 1px solid var(--gray-border);
+      transition: border-color var(--transition), color var(--transition), background-color var(--transition);
+    }
+
+    .team__link:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background-color: rgba(184, 136, 42, 0.04);
+    }
+
+
+    /* ============================================
+       13. FOOTER
+       ============================================ */
+    .footer {
+      background-color: var(--navy-deep);
+      padding: var(--space-3xl) 0 var(--space-xl);
+    }
+
+    .footer__top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: var(--space-xl);
+      padding-bottom: var(--space-3xl);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .footer__logo-mark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--gold);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--gold);
+      margin-right: 10px;
+      vertical-align: middle;
+    }
+
+    .footer__logo-text {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 16px;
+      color: var(--cream);
+      vertical-align: middle;
+    }
+
+    .footer__brand-desc {
+      margin-top: var(--space-md);
+      font-size: 0.875rem;
+      line-height: 1.7;
+      color: var(--gray-light);
+      max-width: 320px;
+    }
+
+    .footer__heading {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: var(--space-md);
+    }
+
+    .footer__list li {
+      font-size: 0.875rem;
+      line-height: 1.7;
+      color: var(--gray-light);
+      margin-bottom: var(--space-xs);
+    }
+
+    .footer__list a {
+      color: var(--gray-light);
+      transition: color var(--transition);
+    }
+
+    .footer__list a:hover {
+      color: var(--gold-light);
+    }
+
+    .footer__bottom {
+      padding-top: var(--space-xl);
+      text-align: center;
+    }
+
+    .footer__confidential {
+      font-size: 0.75rem;
+      line-height: 1.7;
+      color: var(--gray);
+      max-width: 720px;
+      margin: 0 auto var(--space-md);
+      padding-bottom: var(--space-md);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+    }
+
+    .footer__copyright {
+      font-family: var(--font-label);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gray);
+    }
+
+
+    /* ============================================
+       14. KEYFRAME ANIMATIONS
+       ============================================ */
+    @keyframes heroFadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes heroLineGrow {
+      from {
+        opacity: 0;
+        width: 0;
+      }
+      to {
+        opacity: 1;
+        width: 64px;
+      }
+    }
+
+    @keyframes scrollPulse {
+      0%, 100% {
+        opacity: 0.4;
+        transform: scaleY(1);
+      }
+      50% {
+        opacity: 0.15;
+        transform: scaleY(0.6);
+        transform-origin: top;
+      }
+    }
+
+
+    /* ============================================
+       15. RESPONSIVE — TABLET (1024px)
+       ============================================ */
+    @media (max-width: 1024px) {
+
+      .container {
+        padding-left: 32px;
+        padding-right: 32px;
+      }
+
+      .stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about__grid {
+        gap: var(--space-xl);
+      }
+
+      .services__grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-md);
+      }
+
+      .offerings__pipeline-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer__top {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-xl) var(--space-lg);
+      }
+    }
+
+
+    /* ============================================
+       16. RESPONSIVE — TABLET SMALL (768px)
+       ============================================ */
+    @media (max-width: 768px) {
+
+      :root {
+        --nav-height: 64px;
+      }
+
+      .container {
+        padding-left: 24px;
+        padding-right: 24px;
+      }
+
+      .stats,
+      .about,
+      .services,
+      .offerings,
+      .comparison,
+      .team {
+        padding: 80px 0;
+      }
+
+      /* Mobile Nav */
+      .nav__toggle {
+        display: flex;
+      }
+
+      .nav__links {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 300px;
+        height: 100vh;
+        background-color: var(--navy);
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 80px 40px;
+        gap: var(--space-lg);
+        transform: translateX(100%);
+        transition: transform 0.4s var(--ease-out);
+        box-shadow: -8px 0 32px rgba(0, 0, 0, 0.2);
+      }
+
+      .nav__links.is-open {
+        transform: translateX(0);
+      }
+
+      .nav__links a {
+        font-size: 14px;
+        opacity: 1;
+      }
+
+      .nav__cta {
+        margin-top: var(--space-md);
+      }
+
+      /* Hero */
+      .hero {
+        padding: 100px 24px 60px;
+        min-height: 100svh;
+      }
+
+      .hero__eyebrow-line {
+        width: 24px;
+      }
+
+      /* Stats */
+      .stats__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stats__card {
+        padding: var(--space-lg) var(--space-md);
+      }
+
+      /* About */
+      .about__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+      }
+
+      /* Services */
+      .services__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+      }
+
+      /* Pipeline */
+      .offerings__pipeline-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      /* Comparison */
+      .comparison__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+      }
+
+      /* Team */
+      .team__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+      }
+
+      .team__card {
+        padding: var(--space-lg);
+      }
+
+      /* Footer */
+      .footer__top {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+      }
+    }
+
+
+    /* ============================================
+       17. RESPONSIVE — MOBILE (480px)
+       ============================================ */
+    @media (max-width: 480px) {
+
+      .container {
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      .stats__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .offerings__pipeline-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero__meta {
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .hero__meta-sep {
+        display: none;
+      }
+
+      .comparison__col {
+        padding: var(--space-lg);
+      }
+
+      .nav__links {
+        width: 100%;
+      }
+
+      .nav__container {
+        padding: 0 20px;
+      }
+    }
+
+
+    /* ============================================
+       18. PRINT STYLES
+       ============================================ */
+    @media print {
+      .nav,
+      .hero__scroll,
+      .nav__toggle {
+        display: none !important;
+      }
+
+      body {
+        color: #000;
+        background: #fff;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 40px;
+        background: #fff;
+      }
+
+      .hero__title,
+      .hero__tagline,
+      .hero__meta {
+        color: #000;
+      }
+
+      [data-animate] {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+
+
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="nav" id="nav" aria-label="Primary navigation">
+    <div class="nav__container">
+
+      <!-- Logo -->
+      <a href="#hero" class="nav__logo" aria-label="Apex Meridian Trade — Home">
+        <span class="nav__logo-mark">AM</span>
+        <span class="nav__logo-text">Apex Meridian</span>
+      </a>
+
+      <!-- Mobile Toggle -->
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#offerings">Offerings</a></li>
+        <li><a href="#comparison">Why Us</a></li>
+        <li><a href="#team">Leadership</a></li>
+        <li><a href="#contact" class="nav__cta">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <main>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section id="hero" class="hero">
+      <div class="hero__content">
+
+        <div class="hero__eyebrow">
+          <span class="hero__eyebrow-line"></span>
+          <span class="hero__eyebrow-text">Institutional Commodity Trade</span>
+          <span class="hero__eyebrow-line"></span>
+        </div>
+
+        <h1 class="hero__title">
+          Apex Meridian<br>Trade
+        </h1>
+
+        <div class="hero__divider"></div>
+
+        <p class="hero__tagline">
+          Origin Direct Commodity Trade<br>
+          Across Africa &amp; Global Markets
+        </p>
+
+        <div class="hero__meta">
+          <span>Incorporated in Delaware, USA</span>
+          <span class="hero__meta-sep">&mdash;</span>
+          <span>Operations in Accra, Ghana</span>
+        </div>
+
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         STATS SECTION
+         ============================================ -->
+    <section id="stats" class="stats">
+      <div class="container">
+        <div class="stats__grid">
+
+          <div class="stats__card" data-animate>
+            <span class="stats__number">2.4M <small>t</small></span>
+            <span class="stats__label">Annual Commodity Volume</span>
+          </div>
+
+          <div class="stats__card" data-animate>
+            <span class="stats__number">$5B<sup>+</sup></span>
+            <span class="stats__label">Global Trade Value</span>
+          </div>
+
+          <div class="stats__card" data-animate>
+            <span class="stats__number">65<sup>%</sup></span>
+            <span class="stats__label">West African Sourcing Network</span>
+          </div>
+
+          <div class="stats__card" data-animate>
+            <span class="stats__number">12<sup>%</sup></span>
+            <span class="stats__label">Average Intermediary Savings</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         ABOUT SECTION
+         ============================================ -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about__header" data-animate>
+          <span class="section-eyebrow">Our Foundation</span>
+          <h2 class="section-heading">About Apex Meridian</h2>
+          <div class="gold-line"></div>
+        </div>
+
+        <div class="about__grid">
+
+          <!-- Left Column -->
+          <div class="about__col" data-animate>
+            <h3 class="about__col-title">Who We Are</h3>
+            <p class="about__text">
+              Apex Meridian Trade is an institutional commodity trading and private capital firm headquartered in Delaware, USA, with core operations in Accra, Ghana. We specialize in the direct sourcing, logistics management, quality assurance, and trade finance of high-demand agricultural and mineral commodities.
+            </p>
+            <p class="about__text">
+              Our vertically integrated model eliminates unnecessary intermediaries, allowing us to deliver origin-direct products with full traceability, certified quality control, and structured payment solutions tailored to institutional buyers, refineries, and end-users worldwide.
+            </p>
+          </div>
+
+          <!-- Right Column -->
+          <div class="about__col" data-animate>
+            <h3 class="about__col-title">Our Edge</h3>
+            <p class="about__text">
+              We maintain direct, long-standing relationships with licensed suppliers, cooperatives, and mine operators across Ghana, Ivory Coast, Guinea-Bissau, Nigeria, and beyond. Our in-country teams provide on-the-ground expertise in procurement verification, export documentation, and regulatory compliance.
+            </p>
+            <p class="about__text">
+              This regional depth, combined with international trade structuring capabilities, enables us to execute reliably at scale — delivering consistent quality, competitive pricing, and institutional-grade transparency that global commodity buyers require.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         SERVICES SECTION
+         ============================================ -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="services__header" data-animate>
+          <span class="section-eyebrow">What We Deliver</span>
+          <h2 class="section-heading">Core Services</h2>
+          <div class="gold-line"></div>
+        </div>
+
+        <div class="services__grid">
+
+          <!-- Service Card 1 -->
+          <div class="services__card" data-animate>
+            <span class="services__card-number">01</span>
+            <h3 class="services__card-title">Reliable Supply</h3>
+            <p class="services__card-text">
+              Origin-direct sourcing from vetted suppliers, cooperatives, and licensed operators. Every shipment undergoes third-party inspection by SGS, Bureau Veritas, or Intertek before export, ensuring consistent grade compliance and volume reliability.
+            </p>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="services__card" data-animate>
+            <span class="services__card-number">02</span>
+            <h3 class="services__card-title">Flexible Financing</h3>
+            <p class="services__card-text">
+              Structured trade finance solutions including Letters of Credit, Standby Letters of Credit, and Documentary Collections. We work with established banking partners to offer payment terms aligned with your procurement cycles and risk appetite.
+            </p>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="services__card" data-animate>
+            <span class="services__card-number">03</span>
+            <h3 class="services__card-title">Expanding Commodity Network</h3>
+            <p class="services__card-text">
+              A growing portfolio spanning agricultural staples, industrial minerals, and emerging strategic commodities. Our pipeline includes gold dore, lithium, specialty coffee, and refined copper — expanding access to next-generation supply chains.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         CURRENT OFFERING SECTION
+         ============================================ -->
+    <section id="offerings" class="offerings">
+      <div class="container">
+        <div class="offerings__header" data-animate>
+          <span class="section-eyebrow">Active Trade Portfolio</span>
+          <h2 class="section-heading">Current Offerings</h2>
+          <div class="gold-line"></div>
+        </div>
+
+        <div class="offerings__table-wrap" data-animate>
+          <table class="offerings__table">
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Origin</th>
+                <th>Delivery Terms</th>
+                <th>Quality Control</th>
+                <th>Payment Terms</th>
+                <th>Volume</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Natural Rubber</strong><br><span class="table-detail">RSS-1 / TSR-20</span></td>
+                <td>Côte d'Ivoire</td>
+                <td>CIF Rotterdam<br>FOB Abidjan</td>
+                <td>SGS / Bureau Veritas</td>
+                <td>LC at Sight<br>SBLC</td>
+                <td>5,000 MT / quarter</td>
+              </tr>
+              <tr>
+                <td><strong>Raw Cocoa Beans</strong><br><span class="table-detail">Grade I / Ghana Fermented</span></td>
+                <td>Ghana</td>
+                <td>CIF Tema<br>FOB Takoradi</td>
+                <td>COCOBOD Certified</td>
+                <td>CAD / LC 60 days</td>
+                <td>3,000 MT / month</td>
+              </tr>
+              <tr>
+                <td><strong>Manganese Ore</strong><br><span class="table-detail">44% Mn content min.</span></td>
+                <td>Ghana</td>
+                <td>CIF Tema Port<br>FOB Takoradi</td>
+                <td>Intertek Inspection</td>
+                <td>LC at Sight</td>
+                <td>8,000 MT / month</td>
+              </tr>
+              <tr>
+                <td><strong>Raw Cashew Nuts</strong><br><span class="table-detail">RCN Out-Turn 48 lbs+</span></td>
+                <td>Guinea-Bissau</td>
+                <td>FOB Bissau<br>CIF Rotterdam</td>
+                <td>GAFTA Standards</td>
+                <td>CAD / TT Transfer</td>
+                <td>2,000 MT / season</td>
+              </tr>
+              <tr>
+                <td><strong>Sesame Seeds</strong><br><span class="table-detail">Hulled / 99.95% Purity</span></td>
+                <td>Nigeria</td>
+                <td>FOB Apapa<br>CIF Jeddah</td>
+                <td>SONCAP Certified</td>
+                <td>LC 30 days</td>
+                <td>1,500 MT / quarter</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Pipeline Block -->
+        <div class="offerings__pipeline" data-animate>
+          <h3 class="offerings__pipeline-title">Pipeline</h3>
+          <p class="offerings__pipeline-subtitle">Upcoming sectors under active development for 2025–2026</p>
+          <div class="offerings__pipeline-grid">
+
+            <div class="offerings__pipeline-item">
+              <span class="offerings__pipeline-label">Gold Dore Bars</span>
+              <span class="offerings__pipeline-detail">Ghana / Burkina Faso — Q3 2025</span>
+            </div>
+
+            <div class="offerings__pipeline-item">
+              <span class="offerings__pipeline-label">Lithium Spodumene</span>
+              <span class="offerings__pipeline-detail">Zimbabwe — Q4 2025</span>
+            </div>
+
+            <div class="offerings__pipeline-item">
+              <span class="offerings__pipeline-label">Green Coffee (Arabica)</span>
+              <span class="offerings__pipeline-detail">Ethiopia — Q1 2026</span>
+            </div>
+
+            <div class="offerings__pipeline-item">
+              <span class="offerings__pipeline-label">Refined Copper Cathodes</span>
+              <span class="offerings__pipeline-detail">DRC — Q2 2026</span>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         COMPARISON SECTION
+         ============================================ -->
+    <section id="comparison" class="comparison">
+      <div class="container">
+        <div class="comparison__header" data-animate>
+          <span class="section-eyebrow section-eyebrow--light">The Difference</span>
+          <h2 class="section-heading section-heading--light">Why Apex Meridian</h2>
+          <div class="gold-line"></div>
+        </div>
+
+        <div class="comparison__grid">
+
+          <!-- The Market Today -->
+          <div class="comparison__col comparison__col--market" data-animate>
+            <h3 class="comparison__col-title">The Market Today</h3>
+            <ul class="comparison__list">
+              <li>Generic sourcing platforms with limited verification</li>
+              <li>Weak supplier visibility and opaque pricing structures</li>
+              <li>Multiple middlemen inflating cost at each stage</li>
+              <li>Unstable logistics with inconsistent delivery timelines</li>
+              <li>Fragmented trade documentation and compliance gaps</li>
+            </ul>
+          </div>
+
+          <!-- Apex Meridian -->
+          <div class="comparison__col comparison__col--apex" data-animate>
+            <h3 class="comparison__col-title">Apex Meridian</h3>
+            <ul class="comparison__list">
+              <li>Direct supplier relationships built on years of trust</li>
+              <li>Institutional trade execution with full transparency</li>
+              <li>Regional expertise with in-country sourcing teams</li>
+              <li>Structured financing aligned with buyer procurement cycles</li>
+              <li>End-to-end documentation, inspection, and compliance</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================
+         LEADERSHIP SECTION
+         ============================================ -->
+    <section id="team" class="team">
+      <div class="container">
+        <div class="team__header" data-animate>
+          <span class="section-eyebrow">Governance</span>
+          <h2 class="section-heading">Leadership</h2>
+          <div class="gold-line"></div>
+        </div>
+
+        <div class="team__grid">
+
+          <!-- Executive 1 — Founder & CEO -->
+          <div class="team__card" data-animate>
+            <div class="team__photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face"
+                alt="Portrait of Daniel K. Asante, Founder and CEO"
+                class="team__photo"
+                loading="lazy"
+                width="400"
+                height="400"
+              >
+            </div>
+            <h3 class="team__name">Daniel K. Asante</h3>
+            <span class="team__role">Founder &amp; Chief Executive Officer</span>
+            <p class="team__bio">
+              A commodity trade specialist with over 18 years of experience in West African sourcing, trade finance, and cross-border logistics. Daniel founded Apex Meridian to bridge the trust gap between origin suppliers and global institutional buyers.
+            </p>
+            <div class="team__links">
+              <a href="mailto:d.asante@apexmeridiantrade.com" class="team__link">Email</a>
+              <a href="https://linkedin.com" class="team__link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Executive 2 — Executive Chairman -->
+          <div class="team__card" data-animate>
+            <div class="team__photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face"
+                alt="Portrait of Richard M. Okonkwo, Executive Chairman"
+                class="team__photo"
+                loading="lazy"
+                width="400"
+                height="400"
+              >
+            </div>
+            <h3 class="team__name">Richard M. Okonkwo</h3>
+            <span class="team__role">Executive Chairman</span>
+            <p class="team__bio">
+              Former senior executive at a multinational agribusiness group with deep expertise in African supply chain governance, regulatory affairs, and institutional capital partnerships. Richard provides strategic oversight across all trade operations and investor relations.
+            </p>
+            <div class="team__links">
+              <a href="mailto:r.okonkwo@apexmeridiantrade.com" class="team__link">Email</a>
+              <a href="https://linkedin.com" class="team__link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Executive 3 — President & Trade Director -->
+          <div class="team__card" data-animate>
+            <div class="team__photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face"
+                alt="Portrait of Amara L. Diallo, President and Trade Director"
+                class="team__photo"
+                loading="lazy"
+                width="400"
+                height="400"
+              >
+            </div>
+            <h3 class="team__name">Amara L. Diallo</h3>
+            <span class="team__role">President &amp; Trade Director</span>
+            <p class="team__bio">
+              A seasoned trade director with a background in international commodity markets, logistics coordination, and contract negotiation. Amara leads day-to-day trade execution, supplier relations, and quality assurance across all active commodity lines.
+            </p>
+            <div class="team__links">
+              <a href="mailto:a.diallo@apexmeridiantrade.com" class="team__link">Email</a>
+              <a href="https://linkedin.com" class="team__link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer__top">
+
+        <!-- Footer Brand -->
+        <div class="footer__brand">
+          <span class="footer__logo-mark">AM</span>
+          <span class="footer__logo-text">Apex Meridian Trade</span>
+          <p class="footer__brand-desc">
+            Origin direct commodity trade across Africa and global markets. Institutional-grade sourcing, logistics, and trade finance.
+          </p>
+        </div>
+
+        <!-- Footer Contact -->
+        <div class="footer__contact">
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__list">
+            <li><a href="mailto:trade@apexmeridiantrade.com">trade@apexmeridiantrade.com</a></li>
+            <li><a href="mailto:info@apexmeridiantrade.com">info@apexmeridiantrade.com</a></li>
+            <li><a href="mailto:leadership@apexmeridiantrade.com">leadership@apexmeridiantrade.com</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Locations -->
+        <div class="footer__locations">
+          <h4 class="footer__heading">Offices</h4>
+          <ul class="footer__list">
+            <li>1209 Orange Street<br>Wilmington, DE 19801, USA</li>
+            <li>14 Ring Road Central<br>Accra, Ghana</li>
+          </ul>
+        </div>
+
+        <!-- Footer Links -->
+        <div class="footer__links-col">
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__list">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#offerings">Current Offerings</a></li>
+            <li><a href="#team">Leadership</a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer__bottom">
+        <p class="footer__confidential">
+          This website and its contents are confidential and intended solely for the use of parties engaged in legitimate commodity trade inquiries with Apex Meridian Trade. Unauthorized distribution is prohibited.
+        </p>
+        <p class="footer__copyright">
+          &copy; 2025 Apex Meridian Trade. All rights reserved. Incorporated in the State of Delaware, USA.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ============================================
+       INLINE JAVASCRIPT
+       ============================================ -->
+  <script>
+    /* ============================================
+       APEX MERIDIAN TRADE — Main JavaScript
+       Minimal, production-ready
+       ============================================ */
+
+    (function () {
+      'use strict';
+
+      /* ------------------------------------------
+         1. SCROLL ANIMATIONS (Intersection Observer)
+         ------------------------------------------ */
+      function initScrollAnimations() {
+        var animatedElements = document.querySelectorAll('[data-animate]');
+
+        if (!animatedElements.length) return;
+
+        if (!('IntersectionObserver' in window)) {
+          animatedElements.forEach(function (el) {
+            el.classList.add('is-visible');
+          });
+          return;
+        }
+
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                var parent = entry.target.parentElement;
+                var siblings = parent.querySelectorAll('[data-animate]');
+                var index = Array.prototype.indexOf.call(siblings, entry.target);
+                entry.target.style.transitionDelay = (index * 0.1) + 's';
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          {
+            threshold: 0.15,
+            rootMargin: '0px 0px -40px 0px'
+          }
+        );
+
+        animatedElements.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+
+      /* ------------------------------------------
+         2. NAVIGATION SCROLL EFFECT
+         ------------------------------------------ */
+      function initNavScroll() {
+        var nav = document.getElementById('nav');
+        if (!nav) return;
+
+        var ticking = false;
+
+        function checkScroll() {
+          if (window.scrollY > 80) {
+            nav.classList.add('nav--scrolled');
+          } else {
+            nav.classList.remove('nav--scrolled');
+          }
+        }
+
+        window.addEventListener('scroll', function () {
+          if (!ticking) {
+            window.requestAnimationFrame(function () {
+              checkScroll();
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }, { passive: true });
+
+        checkScroll();
+      }
+
+
+      /* ------------------------------------------
+         3. MOBILE NAVIGATION TOGGLE
+         ------------------------------------------ */
+      function initMobileNav() {
+        var toggle = document.getElementById('navToggle');
+        var links = document.getElementById('navLinks');
+        if (!toggle || !links) return;
+
+        toggle.addEventListener('click', function () {
+          var isOpen = links.classList.toggle('is-open');
+          toggle.classList.toggle('is-active');
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          document.body.style.overflow = isOpen ? 'hidden' : '';
+        });
+
+        // Close on link click
+        links.querySelectorAll('a').forEach(function (anchor) {
+          anchor.addEventListener('click', function () {
+            links.classList.remove('is-open');
+            toggle.classList.remove('is-active');
+            toggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+          });
+        });
+
+        // Close on Escape
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && links.classList.contains('is-open')) {
+            links.classList.remove('is-open');
+            toggle.classList.remove('is-active');
+            toggle.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+          }
+        });
+      }
+
+
+      /* ------------------------------------------
+         4. SMOOTH SCROLL FALLBACK
+         ------------------------------------------ */
+      function initSmoothScroll() {
+        if ('scrollBehavior' in document.documentElement.style) return;
+
+        document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+          anchor.addEventListener('click', function (e) {
+            var targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            var target = document.querySelector(targetId);
+            if (target) {
+              e.preventDefault();
+              window.scrollTo({
+                top: target.getBoundingClientRect().top + window.scrollY - 80,
+                behavior: 'smooth'
+              });
+            }
+          });
+        });
+      }
+
+
+      /* ------------------------------------------
+         INITIALIZE ON DOM READY
+         ------------------------------------------ */
+      document.addEventListener('DOMContentLoaded', function () {
+        initScrollAnimations();
+        initNavScroll();
+        initMobileNav();
+        initSmoothScroll();
+      });
+
+    })();
+  </script>
+
+</body>
+</html>
